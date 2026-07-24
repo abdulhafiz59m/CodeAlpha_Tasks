@@ -30,26 +30,6 @@ A simple text-based Hangman game where the player guesses a randomly selected wo
 
 ---
 
-### ✅ Task 2: Stock Portfolio Tracker
-
-A simple stock portfolio tracker that calculates the total investment value based on manually defined stock prices.
-
-#### Features:
-- Uses a hardcoded stock price dictionary
-- Accepts stock names and quantities from the user
-- Calculates individual investment values
-- Calculates total portfolio investment
-- Saves the portfolio summary to a `.txt` file
-
-#### Concepts Used:
-- Dictionaries
-- User input/output
-- Loops
-- Basic arithmetic
-- File handling
-
----
-
 ### ✅ Task 3: File Automation Script
 
 A Python automation script that automatically moves all `.jpg` files from one folder to another folder.
